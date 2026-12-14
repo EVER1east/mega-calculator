@@ -23,7 +23,7 @@
         android:id="@+id/calculateButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Розрахувати" />
+        android:text="Розрахувати потужність процентів" />
 
     <TextView
         android:id="@+id/resultText"
